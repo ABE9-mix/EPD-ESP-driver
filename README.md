@@ -9,6 +9,22 @@
 
 ---
 
+## 直接下载（Releases）
+
+不想自己编译，直接去 [Releases](https://github.com/ABE9-mix/EPD-ESP-driver/releases) 下载：
+
+| 文件 | 用途 |
+|---|---|
+| `EPD-Weather-v1.0.0-merged.bin` | 固件合并镜像，烧录地址 `0x0`（esptool / 乐鑫 Flash Download Tool） |
+| `EPD-Weather-v1.0.0-firmware.zip` | 固件包：合并镜像 + 分文件 bin + `flash.bat` + 烧录说明 |
+| `epd-weather-service-v1.0.0.zip` | 电脑端 BLE 同步服务（Windows） |
+
+> 固件只适配**同型号硬件**：ESP32-S3 + Pervasive Displays **E2213JS0C1** 2.13" 三色屏，
+> 引脚 CS=10 / DC=13 / RST=14 / BUSY=15 / MOSI=11 / SCLK=12。
+> 烧录步骤见压缩包内的 `README.md`。
+
+---
+
 ## 一、这块屏幕是什么
 
 ### 1.1 来历

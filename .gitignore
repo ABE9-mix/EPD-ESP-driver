@@ -9,6 +9,9 @@ service/logs/
 service/state.json
 service/config.json
 
+# 发布打包产物（本地暂存，正式文件上传到 GitHub Releases）
+releases/
+
 # 预览输出
 preview/
 
